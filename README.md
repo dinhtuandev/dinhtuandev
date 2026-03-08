@@ -107,11 +107,11 @@
 <!-- </div> -->
 
 
-###
+### 👁️ Visitor Counter
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=dinhtuandev.dinhtuandev&"  />
-</div>
+<p align="center">
+  <img src="https://count.getloli.com/get/@dinhtuandev?theme=original-new" alt="Visitor Count" />
+</p>
 
 ###
 ## 💡 Random Dev Quote
