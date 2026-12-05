@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="542" viewBox="0 0 900 542" role="img" aria-label="Activity terminal for dinhtuandev: 22 public repositories, 0 stars, most used language TypeScript">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="542" viewBox="0 0 900 542" role="img" aria-label="Activity terminal for dinhtuandev: 23 public repositories, 0 stars, most used language JavaScript">
   <defs>
     <clipPath id="window"><rect x="0" y="0" width="900" height="542" rx="12"/></clipPath>
     <style>
@@ -28,48 +28,48 @@
 
     <text class="chrome prompt" x="24" y="74">❯</text>
     <text class="chrome cmd" x="48" y="74">gh stats --user dinhtuandev</text>
-    <text class="chrome out" x="24" y="100">repos 22 · stars 0 · forks 0 · last push 2026-10-28</text>
+    <text class="chrome out" x="24" y="100">repos 23 · stars 0 · forks 0 · last push 2026-12-03</text>
     <text class="chrome prompt" x="24" y="140">❯</text>
     <text class="chrome cmd" x="48" y="140">gh langs --user dinhtuandev --chart</text>
-    <text class="chrome str" x="24" y="170">TypeScript</text>
+    <text class="chrome str" x="24" y="170">JavaScript</text>
     <rect x="168.4" y="161" width="240" height="9" rx="2" fill="#21262d"/>
     <rect x="168.4" y="161" width="240" height="9" rx="2" fill="#F89820"/>
-    <text class="chrome out" x="420.4" y="170">31%</text>
-    <text class="chrome str" x="24" y="194">JavaScript</text>
+    <text class="chrome out" x="420.4" y="170">29%</text>
+    <text class="chrome str" x="24" y="194">TypeScript</text>
     <rect x="168.4" y="185" width="240" height="9" rx="2" fill="#21262d"/>
-    <rect x="168.4" y="185" width="178" height="9" rx="2" fill="#3178C6"/>
-    <text class="chrome out" x="420.4" y="194">23%</text>
+    <rect x="168.4" y="185" width="240" height="9" rx="2" fill="#3178C6"/>
+    <text class="chrome out" x="420.4" y="194">29%</text>
     <text class="chrome str" x="24" y="218">Python</text>
     <rect x="168.4" y="209" width="240" height="9" rx="2" fill="#21262d"/>
     <rect x="168.4" y="209" width="116" height="9" rx="2" fill="#A97BFF"/>
-    <text class="chrome out" x="420.4" y="218">15%</text>
+    <text class="chrome out" x="420.4" y="218">14%</text>
     <text class="chrome str" x="24" y="242">Go</text>
     <rect x="168.4" y="233" width="240" height="9" rx="2" fill="#21262d"/>
-    <rect x="168.4" y="233" width="62" height="9" rx="2" fill="#F7DF1E"/>
-    <text class="chrome out" x="420.4" y="242">8%</text>
+    <rect x="168.4" y="233" width="58" height="9" rx="2" fill="#F7DF1E"/>
+    <text class="chrome out" x="420.4" y="242">7%</text>
     <text class="chrome str" x="24" y="266">Java</text>
     <rect x="168.4" y="257" width="240" height="9" rx="2" fill="#21262d"/>
-    <rect x="168.4" y="257" width="62" height="9" rx="2" fill="#00ADD8"/>
-    <text class="chrome out" x="420.4" y="266">8%</text>
+    <rect x="168.4" y="257" width="58" height="9" rx="2" fill="#00ADD8"/>
+    <text class="chrome out" x="420.4" y="266">7%</text>
     <text class="chrome str" x="24" y="290">Jupyter Notebook</text>
     <rect x="168.4" y="281" width="240" height="9" rx="2" fill="#21262d"/>
-    <rect x="168.4" y="281" width="62" height="9" rx="2" fill="#E5484D"/>
-    <text class="chrome out" x="420.4" y="290">8%</text>
+    <rect x="168.4" y="281" width="58" height="9" rx="2" fill="#E5484D"/>
+    <text class="chrome out" x="420.4" y="290">7%</text>
     <text class="chrome str" x="24" y="314">CSS</text>
     <rect x="168.4" y="305" width="240" height="9" rx="2" fill="#21262d"/>
-    <rect x="168.4" y="305" width="62" height="9" rx="2" fill="#F89820"/>
-    <text class="chrome out" x="420.4" y="314">8%</text>
+    <rect x="168.4" y="305" width="58" height="9" rx="2" fill="#F89820"/>
+    <text class="chrome out" x="420.4" y="314">7%</text>
     <text class="chrome prompt" x="24" y="354">❯</text>
     <text class="chrome cmd" x="48" y="354">gh pushes --user dinhtuandev --recent 3</text>
-    <text class="chrome dim" x="24" y="384">2026-10-28</text>
-    <text class="chrome str" x="113.65" y="384">pipdesk</text>
+    <text class="chrome dim" x="24" y="384">2026-12-03</text>
+    <text class="chrome str" x="113.65" y="384">dinhtuandev</text>
     <text class="chrome out" x="276.65" y="384">JavaScript</text>
-    <text class="chrome dim" x="24" y="408">2026-10-22</text>
-    <text class="chrome str" x="113.65" y="408">GoNime</text>
-    <text class="chrome out" x="276.65" y="408">GoNime là một ứng dụng CLI native…</text>
-    <text class="chrome dim" x="24" y="432">2026-10-02</text>
-    <text class="chrome str" x="113.65" y="432">agent-skills-pack</text>
-    <text class="chrome out" x="276.65" y="432">Python</text>
+    <text class="chrome dim" x="24" y="408">2026-10-28</text>
+    <text class="chrome str" x="113.65" y="408">pipdesk</text>
+    <text class="chrome out" x="276.65" y="408">JavaScript</text>
+    <text class="chrome dim" x="24" y="432">2026-10-22</text>
+    <text class="chrome str" x="113.65" y="432">GoNime</text>
+    <text class="chrome out" x="276.65" y="432">GoNime là một ứng dụng CLI native…</text>
     <text class="chrome prompt" x="24" y="496">❯</text>
     <rect class="caret" x="48" y="483" width="9" height="17"/>
   </g>
