@@ -28,7 +28,7 @@
 
     <text class="chrome prompt" x="24" y="74">❯</text>
     <text class="chrome cmd" x="48" y="74">gh stats --user dinhtuandev</text>
-    <text class="chrome out" x="24" y="100">repos 23 · stars 0 · forks 0 · last push 2026-12-03</text>
+    <text class="chrome out" x="24" y="100">repos 23 · stars 0 · forks 0 · last push 2026-12-05</text>
     <text class="chrome prompt" x="24" y="140">❯</text>
     <text class="chrome cmd" x="48" y="140">gh langs --user dinhtuandev --chart</text>
     <text class="chrome str" x="24" y="170">JavaScript</text>
@@ -61,7 +61,7 @@
     <text class="chrome out" x="420.4" y="314">7%</text>
     <text class="chrome prompt" x="24" y="354">❯</text>
     <text class="chrome cmd" x="48" y="354">gh pushes --user dinhtuandev --recent 3</text>
-    <text class="chrome dim" x="24" y="384">2026-12-03</text>
+    <text class="chrome dim" x="24" y="384">2026-12-05</text>
     <text class="chrome str" x="113.65" y="384">dinhtuandev</text>
     <text class="chrome out" x="276.65" y="384">JavaScript</text>
     <text class="chrome dim" x="24" y="408">2026-10-28</text>
